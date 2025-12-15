@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <title>Bacosta Garage | Home</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+    <link rel="stylesheet" href="assets/css/fontawesome.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+
+    <style>
+        body{
+            background:#0f0f0f;
+            color:#f1f1f1;
+            font-family:'Roboto',sans-serif;
+        }
+
+        .navbar, footer{background:#000!important;}
+        .nav-link{color:#f1f1f1!important;}
+        .nav-link:hover{color:#c1121f!important;}
+        .logo{color:#c1121f!important;font-weight:900;}
+        .text-success{color:#c1121f!important;}
+
+        .btn-success{
+            background:#c1121f!important;
+            border:none;
+        }
+        .btn-success:hover{background:#a00e18!important;}
+
+        /* ===== BEST SELLING ===== */
+        .best-selling{
+            padding:80px 0;
+        }
+        .product-card{
+            display:flex;
+            flex-direction:column;
+            align-items:center;
+        }
+        .product-card img{
+            width:100%;
+            max-width:260px;
+            height:180px;
+            object-fit:contain;
+            margin-bottom:20px;
+        }
+        .product-card h5{
+            margin-bottom:15px;
+        }
+
+        footer h2{color:#c1121f;}
+    </style>
+</head>
+
+<body>
+
+<!-- TOP NAV -->
+<nav class="navbar navbar-expand-lg d-none d-lg-block">
+    <div class="container text-light d-flex justify-content-between">
+        <div>
+            <i class="fa fa-envelope mx-2"></i> garagebacosta@gmail.com
+            <i class="fa fa-phone mx-2"></i> 0812-1234-5678
+        </div>
+        <div>
+            <a class="text-light me-2" href="#"><i class="fab fa-instagram"></i></a>
+            <a class="text-light me-2" href="#"><i class="fab fa-facebook"></i></a>
+            <a class="text-light" href="#"><i class="fab fa-twitter"></i></a>
+        </div>
+    </div>
+</nav>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark shadow">
+    <div class="container">
+        <a class="navbar-brand logo h1" href="index.html">Bacosta Garage</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#main_nav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="main_nav">
+            <ul class="navbar-nav mx-auto">
+                <li class="nav-item"><a class="nav-link active" href="#">Beranda</a></li>
+                <li class="nav-item"><a class="nav-link" href="about.html">Tentang Kami</a></li>
+                <li class="nav-item"><a class="nav-link" href="shop.html">Belanja</a></li>
+                <li class="nav-item"><a class="nav-link" href="contact.html">Kontak</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!-- HERO -->
+<section class="py-5">
+    <div class="container">
+        <div class="row align-items-center">
+            <div class="col-lg-6">
+                <h1 class="text-success fw-bold">Bacosta Garage</h1>
+                <p>Garasi motor custom terbesar di Jabodetabek</p>
+            </div>
+            <div class="col-lg-6 text-center">
+                <img src="banner-removebg-preview.png" class="img-fluid">
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- BEST SELLING (SUDAH RAPIH) -->
+<section class="best-selling">
+    <div class="container">
+        <div class="text-center mb-5">
+            <h1>Best Selling</h1>
+            <p>Motor custom favorit pelanggan kami</p>
+        </div>
+
+        <div class="row text-center">
+            <div class="col-md-4">
+                <div class="product-card">
+                    <img src="caferacer.png" alt="Caferacer">
+                    <h5>Caferacer</h5>
+                    <a class="btn btn-success">Pesan Sekarang</a>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="product-card">
+                    <img src="bobber.png" alt="Bobber">
+                    <h5>Bobber</h5>
+                    <a class="btn btn-success">Pesan Sekarang</a>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="product-card">
+                    <img src="chopper'.png" alt="Chopper">
+                    <h5>Chopper</h5>
+                    <a class="btn btn-success">Pesan Sekarang</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="pt-5">
+    <div class="container text-center">
+        <h2>Bacosta Garage</h2>
+        <p>Custom Motor • Lifestyle • Performance</p>
+        <p class="mt-3">&copy; 2025 Bacosta Garage</p>
+    </div>
+</footer>
+
+<script src="assets/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

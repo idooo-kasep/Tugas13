@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <title>Bacosta Garage | Kontak</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <link rel="apple-touch-icon" href="assets/img/apple-icon.png">
+    <link rel="shortcut icon" type="image/x-icon" href="assets/img/favicon.ico">
+
+    <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+    <link rel="stylesheet" href="assets/css/templatemo.css">
+    <link rel="stylesheet" href="assets/css/custom.css">
+
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap">
+    <link rel="stylesheet" href="assets/css/fontawesome.min.css">
+
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.7.1/dist/leaflet.css"/>
+
+    <!-- CUSTOM THEME HITAM MERAH -->
+    <style>
+        :root{
+            --hitam:#0b0b0b;
+            --merah:#c1121f;
+        }
+        body{background:#111;color:#eee;}
+        .text-primary,.text-success{color:var(--merah)!important;}
+        .bg-dark{background:var(--hitam)!important;}
+        .btn-primary,.btn-success{
+            background:var(--merah);
+            border:none;
+        }
+        .btn-primary:hover,.btn-success:hover{
+            background:#a00e18;
+        }
+        .navbar-light .nav-link{color:#eee;}
+        .navbar-light .nav-link:hover{color:var(--merah);}
+        .form-control{
+            background:#1c1c1c;
+            border:1px solid #333;
+            color:#fff;
+        }
+        .form-control::placeholder{color:#aaa;}
+    </style>
+</head>
+
+<body>
+
+<!-- TOP NAV -->
+<nav class="navbar navbar-expand-lg bg-dark d-none d-lg-block">
+    <div class="container text-light">
+        <div class="d-flex justify-content-between">
+            <div>
+                <i class="fa fa-envelope mx-2"></i> info@company.com
+                <i class="fa fa-phone mx-2"></i> 010-020-0340
+            </div>
+            <div>
+                <a class="text-light mx-2" href="#"><i class="fab fa-facebook-f"></i></a>
+                <a class="text-light mx-2" href="#"><i class="fab fa-instagram"></i></a>
+                <a class="text-light mx-2" href="#"><i class="fab fa-twitter"></i></a>
+                <a class="text-light mx-2" href="#"><i class="fab fa-linkedin"></i></a>
+            </div>
+        </div>
+    </div>
+</nav>
+
+<!-- HEADER -->
+<nav class="navbar navbar-expand-lg navbar-light shadow bg-dark">
+    <div class="container">
+        <a class="navbar-brand text-primary h1" href="index.html">Bacosta Garage</a>
+
+        <button class="navbar-toggler bg-light" type="button" data-bs-toggle="collapse" data-bs-target="#main_nav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="main_nav">
+            <ul class="navbar-nav mx-auto">
+                <li class="nav-item"><a class="nav-link" href="index.html">Beranda</a></li>
+                <li class="nav-item"><a class="nav-link" href="about.html">Tentang</a></li>
+                <li class="nav-item"><a class="nav-link" href="shop.html">Produk</a></li>
+                <li class="nav-item"><a class="nav-link active text-primary" href="contact.html">Kontak</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!-- JUDUL -->
+<div class="container-fluid bg-dark py-5">
+    <div class="text-center">
+        <h1 class="text-primary">Hubungi Kami</h1>
+        <p>Kami siap membantu pertanyaan dan kebutuhan Anda</p>
+    </div>
+</div>
+
+<!-- MAP -->
+<div id="mapid" style="height:300px;"></div>
+
+<!-- FORM -->
+<div class="container py-5">
+    <form class="col-md-8 mx-auto">
+        <div class="row mb-3">
+            <div class="col-md-6">
+                <label>Nama</label>
+                <input type="text" class="form-control" placeholder="Nama Anda">
+            </div>
+            <div class="col-md-6">
+                <label>Email</label>
+                <input type="email" class="form-control" placeholder="Email Anda">
+            </div>
+        </div>
+        <div class="mb-3">
+            <label>Subjek</label>
+            <input type="text" class="form-control" placeholder="Subjek pesan">
+        </div>
+        <div class="mb-3">
+            <label>Pesan</label>
+            <textarea class="form-control" rows="6" placeholder="Tulis pesan Anda"></textarea>
+        </div>
+        <div class="text-end">
+            <button class="btn btn-primary btn-lg">Kirim Pesan</button>
+        </div>
+    </form>
+</div>
+
+<!-- FOOTER -->
+<footer class="bg-dark text-light py-4">
+    <div class="container text-center">
+        <p>&copy; 2025 Bacosta Garage. Semua Hak Dilindungi.</p>
+    </div>
+</footer>
+
+<script src="assets/js/bootstrap.bundle.min.js"></script>
+<script src="https://unpkg.com/leaflet@1.7.1/dist/leaflet.js"></script>
+<script>
+    var map = L.map('mapid').setView([-6.200000,106.816666], 13);
+    L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png').addTo(map);
+    L.marker([-6.200000,106.816666]).addTo(map)
+    .bindPopup("Lokasi Toko Zay");
+</script>
+
+</body>
+</html>

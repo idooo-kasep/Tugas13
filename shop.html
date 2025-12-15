@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <title>Bacosta Garage | Produk</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <!-- Bootstrap & Fontawesome -->
+    <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+    <link rel="stylesheet" href="assets/css/fontawesome.min.css">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            background: #0f0f0f;
+            color: #f1f1f1;
+            font-family: 'Roboto', sans-serif;
+            overflow-x: hidden;
+        }
+
+        /* ANIMASI LOAD */
+        .fade-slide {
+            animation: fadeSlide .9s ease forwards;
+        }
+
+        @keyframes fadeSlide {
+            from {
+                opacity: 0;
+                transform: translateY(40px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* NAVBAR */
+        .navbar, #templatemo_nav_top, footer {
+            background: #000 !important;
+        }
+
+        .navbar .nav-link {
+            color: #f1f1f1 !important;
+        }
+
+        .navbar .nav-link.active,
+        .navbar .nav-link:hover {
+            color: #c1121f !important;
+        }
+
+        .logo {
+            color: #c1121f;
+            font-weight: 900;
+        }
+
+        /* SIDEBAR */
+        .sidebar {
+            background: #111;
+            padding: 25px;
+            border-radius: 12px;
+            animation: fadeSlide 1s ease;
+        }
+
+        .sidebar h2 {
+            font-size: 22px;
+            margin-bottom: 20px;
+        }
+
+        .sidebar strong {
+            color: #c1121f;
+        }
+
+        .sidebar li {
+            margin: 6px 0;
+        }
+
+        /* PRODUK */
+        .product-card {
+            background: #111;
+            border-radius: 16px;
+            padding: 25px;
+            height: 100%;
+            transition: all .35s ease;
+        }
+
+        .product-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 45px rgba(193,18,31,.4);
+        }
+
+        .product-card img {
+            max-height: 220px;
+            object-fit: contain;
+            margin-bottom: 20px;
+        }
+
+        .product-card h5 {
+            font-weight: 700;
+        }
+
+        .product-card p {
+            color: #ccc;
+        }
+
+        /* BUTTON */
+        .btn-accent {
+            background: #c1121f;
+            color: #fff;
+            border-radius: 6px;
+            padding: 6px 18px;
+            transition: background .3s ease;
+        }
+
+        .btn-accent:hover {
+            background: #e63946;
+            color: #fff;
+        }
+
+        /* FOOTER */
+        footer h2 {
+            color: #c1121f;
+        }
+
+        footer a {
+            color: #ddd;
+            text-decoration: none;
+        }
+
+        footer a:hover {
+            color: #c1121f;
+        }
+    </style>
+</head>
+
+<body class="fade-slide">
+
+<!-- TOP NAV -->
+<nav class="navbar navbar-expand-lg d-none d-lg-block" id="templatemo_nav_top">
+    <div class="container d-flex justify-content-between text-light">
+        <div>
+            <i class="fa fa-envelope mx-2"></i> info@bacostagarage.com
+            <i class="fa fa-phone mx-2"></i> 0812-3456-7890
+        </div>
+        <div>
+            <i class="fab fa-instagram mx-2"></i>
+            <i class="fab fa-facebook mx-2"></i>
+            <i class="fab fa-twitter"></i>
+        </div>
+    </div>
+</nav>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg shadow">
+    <div class="container">
+        <a class="navbar-brand logo h1" href="index.html">Bacosta Garage</a>
+        <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#main_nav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="main_nav">
+            <ul class="navbar-nav mx-auto">
+                <li class="nav-item"><a class="nav-link" href="index.html">Beranda</a></li>
+                <li class="nav-item"><a class="nav-link" href="about.html">Tentang Kami</a></li>
+                <li class="nav-item"><a class="nav-link active" href="shop.html">Produk</a></li>
+                <li class="nav-item"><a class="nav-link" href="contact.html">Kontak</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!-- KONTEN -->
+<div class="container py-5">
+    <div class="row g-4">
+
+        <!-- SIDEBAR -->
+        <div class="col-lg-3">
+            <div class="sidebar">
+                <h2>Kategori</h2>
+
+                <strong>Jenis Motor</strong>
+                <ul class="list-unstyled ps-3">
+                    <li>Custom</li>
+                </ul>
+
+                <strong>Produk</strong>
+                <ul class="list-unstyled ps-3">
+                    <li>Aksesoris</li>
+                    <li>Merchandise</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- PRODUK -->
+        <div class="col-lg-9">
+            <div class="row g-4">
+
+                <div class="col-md-4">
+                    <div class="product-card text-center">
+                        <img src="helm.png" class="img-fluid">
+                        <h5>Helm Custom</h5>
+                        <p>Rp 2.500.000</p>
+                        <a class="btn btn-accent btn-sm">Detail</a>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="product-card text-center">
+                        <img src="jaket.png" class="img-fluid">
+                        <h5>Jaket Riding</h5>
+                        <p>Rp 1.200.000</p>
+                        <a class="btn btn-accent btn-sm">Detail</a>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="product-card text-center">
+                        <img src="caferacer.png" class="img-fluid">
+                        <h5>Caferacer</h5>
+                        <p>Rp 7.500.000</p>
+                        <a class="btn btn-accent btn-sm">Detail</a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<!-- FOOTER -->
+<footer class="pt-5">
+    <div class="container text-center">
+        <h2>Bacosta Garage</h2>
+        <p>Bengkel Motor Custom & Lifestyle Otomotif</p>
+        <p>&copy; 2025 Bacosta Garage</p>
+    </div>
+</footer>
+
+<script src="assets/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
